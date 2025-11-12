@@ -1,0 +1,16 @@
+# Solicita as notas dos alunos
+nota1 = float(input("Digite a nota do aluno 1: "))
+nota2 = float(input("Digite a nota do aluno 2: "))
+nota3 = float(input("Digite a nota do aluno 3: "))
+
+# Função para verificar se passou ou não
+def verifica_aprovacao(nota):
+    if nota > 6:
+        return "Passou"
+    else:
+        return "Reprovou"
+
+# Mostra o resultado para cada aluno
+print("Aluno 1:", verifica_aprovacao(nota1))
+print("Aluno 2:", verifica_aprovacao(nota2))
+print("Aluno 3:", verifica_aprovacao(nota3))
